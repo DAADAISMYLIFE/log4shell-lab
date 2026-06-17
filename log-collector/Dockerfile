@@ -1,4 +1,4 @@
-FROM maven:3.8.4-openjdk-8 AS builder
+FROM maven:3.8-openjdk-8 AS builder
 WORKDIR /app
 COPY pom.xml .
 RUN mvn dependency:go-offline -q
