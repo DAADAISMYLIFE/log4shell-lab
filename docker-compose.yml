@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  log-collector:
+    build: ./log-collector
+    container_name: lab-log-collector
+    ports:
+      - "8081:8080"
+    volumes:
+      - log-data:/data    # SQLite DB 파일 영구 저장
+
+volumes:
+  log-data:
